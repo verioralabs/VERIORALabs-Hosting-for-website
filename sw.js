@@ -1,6 +1,6 @@
 /* ===================================================================
    Veriora Labs — Service Worker (offline + installable PWA)
-   Version tag: 20260811  (bump this cache name when assets change)
+   Version tag: 20261130  (bump this cache name when assets change)
 
    Strategy:
    - HTML navigations: network-first, so updates show immediately
@@ -11,7 +11,7 @@
      next activate.
    =================================================================== */
 
-var VERSION = "20260811";
+var VERSION = "20261130";
 var CACHE_NAME = "veriora-labs-" + VERSION;
 
 self.addEventListener("install", function (event) {
