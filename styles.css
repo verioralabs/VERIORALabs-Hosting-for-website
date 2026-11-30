@@ -1476,6 +1476,34 @@ svg.caret { width: 14px; height: 14px; max-width: 14px; max-height: 14px; flex: 
   color: var(--signal);
   letter-spacing: 0.02em;
 }
+
+/* Dual-role layout for Founder card */
+.team-roles {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 2px;
+}
+.team-role-primary {
+  color: var(--ink);
+  background: linear-gradient(135deg, rgba(44,104,223,0.1) 0%, rgba(44,104,223,0.06) 100%);
+  border: 1px solid rgba(44,104,223,0.25);
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+}
+.team-role-secondary {
+  color: var(--signal);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+.team-role-sep {
+  color: var(--slate);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  opacity: 0.5;
+}
 .team-degree {
   display: block;
   font-family: var(--font-mono);
