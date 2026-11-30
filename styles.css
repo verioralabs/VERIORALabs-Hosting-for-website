@@ -1342,8 +1342,14 @@ svg.caret { width: 14px; height: 14px; max-width: 14px; max-height: 14px; flex: 
 /* Tier Grids */
 .tier-1-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 32px;
+}
+
+@media (max-width: 1024px) {
+  .tier-1-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 .tier-2-grid {
